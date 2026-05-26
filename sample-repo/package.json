@@ -1,0 +1,17 @@
+{
+  "name": "context-spine-slugify-sample",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Small target repo for testing a Context Spine workflow.",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^3.2.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

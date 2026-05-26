@@ -1,0 +1,25 @@
+{
+  "id": "SLUG-001",
+  "title": "Harden slugify helper",
+  "intent": "Convert user-provided titles into stable, URL-safe slugs for blog and documentation routes.",
+  "acceptanceCriteria": [
+    "Slug output is lowercase",
+    "Leading and trailing whitespace are ignored",
+    "Every run of non-alphanumeric characters becomes a single hyphen",
+    "Consecutive hyphens are collapsed into one hyphen",
+    "Leading and trailing hyphens are removed",
+    "Inputs with no alphanumeric characters return untitled"
+  ],
+  "affectedPaths": [
+    "src/string/slugify.ts",
+    "src/string/slugify.test.ts"
+  ],
+  "constraints": {
+    "language": "typescript",
+    "testFramework": "vitest",
+    "minCoverage": 0.85,
+    "buildCmd": "npm run build",
+    "lintCmd": "npm run lint",
+    "testCmd": "npm test -- --coverage"
+  }
+}

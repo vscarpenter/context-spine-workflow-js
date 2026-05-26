@@ -1,0 +1,20 @@
+{
+  "name": "context-spine-sample-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sample workspace for testing the Context Spine workflow orchestrator.",
+  "scripts": {
+    "typecheck:workflow": "tsc --noEmit --strict --skipLibCheck --module NodeNext --moduleResolution NodeNext --target ES2022 --types node workflow.ts",
+    "run:sample": "tsx workflow.ts ./sample-repo/specs/SLUG-001.json ./sample-repo"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.150",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}

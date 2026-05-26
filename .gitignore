@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+
+# sample-repo has its own .gitignore; these cover the workspace root
+*.tsbuildinfo
